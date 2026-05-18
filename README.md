@@ -1,6 +1,6 @@
-# Retail Pickup Platform
+# ShelfPilot
 
-A multi-tenant retail pickup SaaS starter that targets static storefront deployments, a Cloudflare Worker API, Stripe Connect-ready payment boundaries, and a React Native companion app for iOS and Android.
+ShelfPilot is a multi-tenant retail pickup SaaS starter that targets static storefront deployments, a Cloudflare Worker API, Stripe Connect-ready payment boundaries, and a React Native companion app for iOS and Android.
 
 ## What is implemented
 
@@ -22,4 +22,3 @@ npm run dev:admin
 ```
 
 The static storefront is designed to deploy to GitHub Pages or Cloudflare Pages. The API deploys to Cloudflare Workers and keeps Stripe secrets server-side.
-

@@ -1,4 +1,4 @@
-# Architecture Notes
+# ShelfPilot Architecture Notes
 
 ## Deployment Model
 
@@ -24,4 +24,3 @@
 - Add magic-link email provider integration and signed staff/customer sessions.
 - Add persistent mobile offline storage and background sync retries.
 - Add real image upload to R2 and CSV import/export workflows.
-

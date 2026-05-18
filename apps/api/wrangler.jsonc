@@ -1,6 +1,6 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "retail-pickup-api",
+  "name": "shelfpilot-api",
   "main": "src/index.ts",
   "compatibility_date": "2026-05-18",
   "compatibility_flags": ["nodejs_compat"],
@@ -33,4 +33,3 @@
     ]
   }
 }
-
