@@ -1,0 +1,12 @@
+{
+  "extends": "expo/tsconfig.base",
+  "compilerOptions": {
+    "strict": true,
+    "moduleResolution": "Bundler",
+    "paths": {
+      "@retail/core": ["../../packages/core/src"]
+    }
+  },
+  "include": ["App.tsx", "src"]
+}
+

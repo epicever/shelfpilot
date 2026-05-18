@@ -1,0 +1,20 @@
+{
+  "name": "@retail/api",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "build": "tsc -p tsconfig.json",
+    "deploy": "wrangler deploy"
+  },
+  "dependencies": {
+    "@retail/core": "file:../../packages/core"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20251213.0",
+    "typescript": "^5.9.3",
+    "wrangler": "^4.56.0"
+  }
+}
+

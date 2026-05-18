@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.vite/
+.wrangler/
+.expo/
+.tools/
+.tmp-*.mjs
+*-screenshot.png
+*.log
+*.tsbuildinfo
+*.local

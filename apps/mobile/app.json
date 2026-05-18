@@ -1,0 +1,20 @@
+{
+  "expo": {
+    "name": "Retail Companion",
+    "slug": "retail-companion",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "scheme": "retailcompanion",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.retailpickup.companion"
+    },
+    "android": {
+      "package": "com.retailpickup.companion"
+    },
+    "plugins": [
+      "expo-secure-store"
+    ]
+  }
+}
+
